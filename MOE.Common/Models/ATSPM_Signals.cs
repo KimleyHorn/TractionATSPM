@@ -9,13 +9,13 @@ namespace MOE.Common.Models
 {
     [DataContract]
     public partial class
-        Signal
+        ATSPM_Signals
     {
         [NotMapped] private string signalID;
 
         [SuppressMessage("Microsoft.Usage",
             "CA2214:DoNotCallOverridableMethodsInConstructors")]
-        public Signal()
+        public ATSPM_Signals()
         {
         }
 
@@ -116,7 +116,7 @@ namespace MOE.Common.Models
 
         [Display(Name = "Areas")]
         [DataMember]
-        public virtual ICollection<Area> Areas { get; set; }
+        public virtual ICollection<Area> Areas   { get; set; }
 
         [DataMember]
         public List<int> AreaIds { get; set; }
